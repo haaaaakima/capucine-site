@@ -1,0 +1,20 @@
+:root{--fond:#FFF9F4;--carte:#FFFFFF;--texte:#3A3631;--doux:#7A716A;--trait:#F1E4D8;--lien:#D9546A;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--fond:#2A2826;--carte:#353230;--texte:#F6F1EC;--doux:#B9AFA6;--trait:#45413D;--lien:#F8B05A;color-scheme:dark}}
+*{box-sizing:border-box}
+html[lang="fr"] [lang="en"],html[lang="en"] [lang="fr"]{display:none}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.6 "Raleway",system-ui,sans-serif}
+.barre,main,footer{max-width:720px;margin:0 auto;padding-inline:18px}
+.barre{display:flex;align-items:center;justify-content:space-between;padding-block:18px}
+.marque{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--texte);font-size:24px;font-weight:300}
+.marque img{border-radius:10px}
+.langue{font:600 14px "Raleway",sans-serif;color:#fff;background:linear-gradient(90deg,#F8B05A,#D9546A);border:0;border-radius:99px;padding:8px 16px;cursor:pointer}
+h1{font-weight:300;font-size:34px;line-height:1.2;margin:12px 0 22px}
+h2{font-size:19px;font-weight:600;margin:0 0 6px}
+section{background:var(--carte);border:1px solid var(--trait);border-radius:20px;padding:16px 18px;margin-bottom:14px}
+section p{margin:0 0 8px}section p:last-child{margin-bottom:0}
+ul{margin:0;padding-left:1.3em}li{margin-bottom:6px}
+a{color:var(--lien)}
+.maj{color:var(--doux);font-size:15px}
+.hero{text-align:center;padding:40px 0 20px}.hero img{border-radius:28px}
+footer{padding-block:24px 40px;color:var(--doux);font-size:15px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:8px}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité · Capucine</title>
+<link rel="icon" href="icone.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="barre">
+  <a class="marque" href="index.html"><img src="icone.png" alt="" width="40" height="40"><span>Capucine</span></a>
+  <button class="langue" type="button" onclick="changerLangue()"><span lang="fr">English</span><span lang="en">Français</span></button>
+</header>
+<main>
+<h1><span lang="fr">Politique de confidentialité</span><span lang="en">Privacy policy</span></h1>
+<section><h2><span lang="fr">En bref</span><span lang="en">In short</span></h2><div lang="fr"><p>Capucine est éditée par Allokrea. L'app fonctionne sans compte, sans e-mail et sans nom. Il n'y a ni publicité, ni outil d'analyse, ni pistage.</p></div><div lang="en"><p>Capucine is published by Allokrea. The app works without an account, email or name. There are no ads, no analytics and no tracking.</p></div></section>
+<section><h2><span lang="fr">Ce qui reste sur ton téléphone</span><span lang="en">What stays on your phone</span></h2><div lang="fr"><p>Tes réglages (fond, police, thèmes), tes favoris et, si tu en choisis une, la photo que tu utilises comme fond. La photo est copiée dans l'app sur ton téléphone et n'est envoyée nulle part. L'app accède seulement à la photo que tu choisis, jamais au reste de ta galerie.</p></div><div lang="en"><p>Your settings (background, font, themes), your favourites and, if you pick one, the photo you use as a background. The photo is copied into the app on your phone and is never sent anywhere. The app only accesses the photo you choose, never the rest of your gallery.</p></div></section>
+<section><h2><span lang="fr">Les widgets</span><span lang="en">Widgets</span></h2><div lang="fr"><p>Pour afficher le message du jour sur ton écran d'accueil, l'app prépare le texte et l'image du widget sur ton téléphone. Rien ne quitte ton téléphone.</p></div><div lang="en"><p>To show the message of the day on your home screen, the app prepares the widget text and image on your phone. Nothing leaves your phone.</p></div></section>
+<section><h2><span lang="fr">Les achats</span><span lang="en">Purchases</span></h2><div lang="fr"><p>L'abonnement Premium et l'achat à vie passent par l'App Store ou Google Play. RevenueCat, notre prestataire de gestion des achats, reçoit seulement les informations d'achat et un identifiant anonyme tiré au hasard, pour savoir si Premium est actif. Nous ne voyons jamais tes moyens de paiement. Tu peux gérer ou annuler un abonnement dans les réglages de ton store.</p></div><div lang="en"><p>The Premium subscription and lifetime purchase go through the App Store or Google Play. RevenueCat, our purchase management provider, only receives the purchase details and a random anonymous identifier, to know whether Premium is active. We never see your payment details. You can manage or cancel a subscription in your store settings.</p></div></section>
+<section><h2><span lang="fr">Ce que nous ne faisons pas</span><span lang="en">What we don't do</span></h2><div lang="fr"><p>Pas de compte, pas de publicité, pas de localisation, pas d'accès à tes contacts, à ton micro ou à ta caméra. Rien n'est revendu.</p></div><div lang="en"><p>No account, no ads, no location, no access to your contacts, microphone or camera. Nothing is sold.</p></div></section>
+<section><h2><span lang="fr">Effacer tes données</span><span lang="en">Erasing your data</span></h2><div lang="fr"><p>Désinstalle l'app : tout ce qu'elle a gardé sur ton téléphone est effacé.</p></div><div lang="en"><p>Uninstall the app: everything it kept on your phone is erased.</p></div></section>
+<section><h2><span lang="fr">Tes droits</span><span lang="en">Your rights</span></h2><div lang="fr"><p>Pour toute question sur tes données, écris-nous à frimouz.pro@gmail.com.</p></div><div lang="en"><p>For any question about your data, write to us at frimouz.pro@gmail.com.</p></div></section>
+<p class="maj"><span lang="fr">Mise à jour : 9 décembre 2026</span><span lang="en">Updated: December 9, 2026</span></p>
+</main>
+<footer>
+  <nav><a href="confidentialite.html"><span lang="fr">Confidentialité</span><span lang="en">Privacy</span></a></nav>
+  <p>Contact : <a href="mailto:frimouz.pro@gmail.com">frimouz.pro@gmail.com</a></p>
+  <p><span lang="fr">Capucine est éditée par Allokrea.</span><span lang="en">Capucine is published by Allokrea.</span></p>
+</footer>
+<script>
+function appliquer(l){document.documentElement.lang=l;try{localStorage.setItem('langue',l)}catch(e){}}
+function changerLangue(){appliquer(document.documentElement.lang==='fr'?'en':'fr')}
+(function(){var l=null;try{l=localStorage.getItem('langue')}catch(e){}
+var q=new URLSearchParams(location.search).get('lang');l=q||l||((navigator.language||'fr').slice(0,2)==='fr'?'fr':'en');appliquer(l)})();
+</script>
+</body>
+</html>
